@@ -9,3 +9,4 @@
 - **Business Analyst:** Krist Fel A. Cemanes
 - **Scrum Master:** Adrian J. Yaun
 - **Agile Project Board:** https://github.com/users/4drian-yaun/projects/1
+- **Product Backlog & User Story List:** [14_tultol_Product_Backlog.xlsx](./14_tultol_Product_Backlog.xlsx) (5 Epics · 15 Features · 39 PO-Approved & INVEST-Verified User Stories · 66 Tasks)
